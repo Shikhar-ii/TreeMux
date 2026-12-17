@@ -13,11 +13,11 @@ export default function StartNode() {
       >
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center">
-            <span className="text-base font-bold text-bg-dark">TH</span>
+            <span className="text-base font-bold text-bg-dark">TM</span>
           </div>
           <div>
-            <h2 className="text-sm font-bold text-cream">TreeHacks</h2>
-            <p className="text-[10px] font-mono text-primary">2026 Builds</p>
+            <h2 className="text-sm font-bold text-cream">TreeMux</h2>
+            <p className="text-[10px] font-mono text-primary">Project Builds</p>
           </div>
         </div>
         <div className="flex items-center gap-1.5 mt-3">

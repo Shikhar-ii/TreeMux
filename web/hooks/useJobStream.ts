@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback, useRef } from 'react'
 
-const STORAGE_KEY = 'treehacks-events'
+const STORAGE_KEY = 'treemux-events'
 
 export interface JobStep {
   stepIndex: number

@@ -71,4 +71,5 @@ Open `http://localhost:3000` for the app. The `/live` page shows the live-build 
 - Keep real API keys, tokens, and local `.env` files private. Do not commit them.
 - A local API address is not reachable from Modal; use a public development tunnel for `CALLBACK_BASE_URL` when running workers locally.
 
-Built for [TreeHacks 2026](https://www.treehacks.com/).
+TreeMux brings ideation, implementation, deployment, and evaluation into one repeatable workflow.
+

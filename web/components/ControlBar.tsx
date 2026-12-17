@@ -35,11 +35,11 @@ export default function ControlBar({
         {/* Logo + Title */}
         <div className="flex items-center gap-3 shrink-0">
           <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-            <span className="text-sm font-bold text-bg-dark">TH</span>
+            <span className="text-sm font-bold text-bg-dark">TM</span>
           </div>
           <div className="hidden sm:block">
-            <h1 className="text-sm font-semibold text-cream leading-tight">TreeHacks Simulator</h1>
-            <p className="text-xs text-text-muted">2026 Edition</p>
+            <h1 className="text-sm font-semibold text-cream leading-tight">TreeMux Simulator</h1>
+            <p className="text-xs text-text-muted">Parallel Build Pipeline</p>
           </div>
         </div>
 

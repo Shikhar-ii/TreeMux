@@ -14,10 +14,10 @@ export default function LivePage() {
         <div className="flex items-center justify-between px-4 py-3 gap-4 max-w-[1800px] mx-auto">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-              <span className="text-sm font-bold text-bg-dark">TH</span>
+              <span className="text-sm font-bold text-bg-dark">TM</span>
             </div>
             <div>
-              <h1 className="text-sm font-semibold text-cream leading-tight">TreeHacks Live</h1>
+              <h1 className="text-sm font-semibold text-cream leading-tight">TreeMux Live</h1>
               <p className="text-xs text-text-muted">Build Pipeline</p>
             </div>
           </div>

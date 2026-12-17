@@ -10,11 +10,11 @@ import { useTaskStream, type TaskInput } from '../../hooks/useTaskStream'
 import PipelineFlow from '../../components/pipeline/PipelineFlow'
 import EvalSidebar from '../../components/pipeline/EvalSidebar'
 
-// ─── TreeHacks prefill ──────────────────────────────────────────
+// ─── Sample project prefill ──────────────────────────────────────
 
-const TREEHACKS_PREFILL: TaskInput = {
+const SAMPLE_PROJECT: TaskInput = {
   taskDescription:
-    `You are participating in TreeHacks 2026, Stanford's flagship hackathon. Build an innovative, production-ready web app that could win prizes. The app must be creative, technically impressive, and solve a real problem. API keys for Anthropic, OpenAI, and OpenRouter are available in the environment. Deploy to Vercel and make it demo-ready. Focus on: novelty, feasibility, demo readiness, and market clarity.`,
+    'Build a polished, production-ready web application that solves a clear user problem. Prioritize a useful core workflow, thoughtful user experience, technical quality, and a deployable result.',
   workers: 2,
   workerDescriptions: [
     'Full-stack engineer who excels at building polished UIs with React/Next.js and integrating AI APIs.',
@@ -22,8 +22,8 @@ const TREEHACKS_PREFILL: TaskInput = {
   ],
   evaluator: {
     count: 1,
-    role: 'TreeHacks judge',
-    criteria: 'novelty, feasibility, demo readiness, market clarity',
+    role: 'Product evaluator',
+    criteria: 'user value, usability, technical quality, deployment readiness',
   },
 }
 
@@ -65,12 +65,12 @@ export default function CreatePage() {
     }
   }, [phase, stream.evalResults])
 
-  function prefillTreeHacks() {
-    setTaskDescription(TREEHACKS_PREFILL.taskDescription)
-    setWorkers(TREEHACKS_PREFILL.workers)
-    setWorkerDescs([...TREEHACKS_PREFILL.workerDescriptions])
-    setEvalRole(TREEHACKS_PREFILL.evaluator?.role ?? '')
-    setEvalCriteria(TREEHACKS_PREFILL.evaluator?.criteria ?? '')
+  function prefillSampleProject() {
+    setTaskDescription(SAMPLE_PROJECT.taskDescription)
+    setWorkers(SAMPLE_PROJECT.workers)
+    setWorkerDescs([...SAMPLE_PROJECT.workerDescriptions])
+    setEvalRole(SAMPLE_PROJECT.evaluator?.role ?? '')
+    setEvalCriteria(SAMPLE_PROJECT.evaluator?.criteria ?? '')
   }
 
   function handleWorkerCount(n: number) {
@@ -194,11 +194,11 @@ export default function CreatePage() {
                 {/* Prefill */}
                 <div className="flex items-center gap-3">
                   <button
-                    onClick={prefillTreeHacks}
+                    onClick={prefillSampleProject}
                     className="inline-flex items-center gap-2 px-4 py-2 text-xs font-mono text-primary border border-primary/30 rounded-lg hover:bg-primary/10 transition-colors cursor-pointer"
                   >
                     <Sparkles size={12} />
-                    Prefill: TreeHacks 2026
+                    Use sample project
                   </button>
                 </div>
 
@@ -274,7 +274,7 @@ export default function CreatePage() {
                           <input
                             value={evalRole}
                             onChange={e => setEvalRole(e.target.value)}
-                            placeholder="Evaluator role (e.g. TreeHacks judge)"
+                            placeholder="Evaluator role (e.g. product reviewer)"
                             className="w-full bg-bg-card border border-border-green rounded-lg px-4 py-2.5 text-xs text-cream placeholder:text-text-muted/50 font-mono focus:outline-none focus:border-primary/60 transition-colors"
                           />
                           <input

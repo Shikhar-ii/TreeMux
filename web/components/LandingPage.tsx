@@ -222,8 +222,7 @@ export default function LandingPage({ onStart, onCreateTask }: LandingPageProps)
             transition={{ delay: 0.7 }}
             className="text-[11px] text-text-muted/60 font-mono leading-relaxed mb-10 border-l-2 border-primary/20 pl-4"
           >
-            Today we simulated TreeHacks. With compute,
-            imagine simulating an entire YC batch and iterating over them.
+            TreeMux coordinates parallel product builds and evaluations, making it easier to compare implementations and refine promising ideas.
           </motion.p>
 
           {/* CTA */}
@@ -247,7 +246,7 @@ export default function LandingPage({ onStart, onCreateTask }: LandingPageProps)
 
           {/* Footer */}
           <p className="text-[10px] text-text-muted font-mono mt-12">
-            Stanford TreeHacks 2026
+            Parallel building and evaluation, in one place.
           </p>
         </div>
       </motion.div>

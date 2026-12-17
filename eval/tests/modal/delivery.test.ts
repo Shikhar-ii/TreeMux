@@ -5,7 +5,7 @@ describe("delivery webhook", () => {
   it("buildDeliveryPayload creates correct structure", () => {
     const payload = buildDeliveryPayload({
       runId: "run-123",
-      scenario: "TreeHacks 2026",
+      scenario: "Product Prototype Review",
       rankings: [{ projectName: "HealthBot", compositeScore: 8.5 }],
       outliers: { noOutliersDetected: true },
       reports: {
@@ -17,7 +17,7 @@ describe("delivery webhook", () => {
     });
 
     expect(payload.runId).toBe("run-123");
-    expect(payload.metadata.scenario).toBe("TreeHacks 2026");
+    expect(payload.metadata.scenario).toBe("Product Prototype Review");
     expect(payload.metadata.projectCount).toBe(10);
     expect(payload.metadata.judgeCount).toBe(5);
     expect(payload.metadata.completedAt).toBeTruthy();
